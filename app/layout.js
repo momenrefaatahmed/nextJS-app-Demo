@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -20,6 +21,20 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <nav
+          style={{
+            width: "100%",
+            height: "60px",
+            background: "teal",
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+          }}
+        >
+          <Link style={{margin: "3px"}} href="/">Home</Link>
+          <Link style={{margin: "3px"}} href="/posts">Posts</Link>
+          <Link style={{margin: "3px"}} href="/articles">Articles</Link>
+        </nav>
         {children}
       </body>
     </html>
